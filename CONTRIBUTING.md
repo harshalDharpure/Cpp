@@ -1,6 +1,6 @@
 # Contributing a correction
 
-[Open an issue](https://github.com/harshalDharpure/Cpp/issues/new) with the problem number, smallest input that demonstrates the issue, expected output, actual output and a short explanation. Include the compiler version for build errors.
+[Open an issue](https://github.com/harshalDharpure/competitive-programming-cpp/issues/new/choose) with the problem number, smallest input that demonstrates the issue, expected output, actual output and a short explanation. Include the compiler version for build errors.
 
 For a pull request, edit the relevant page under `problems/`. Keep the input limits, output convention, example, reasoning, running time and program consistent. Preserve the number and topic links. Include a regression case in the pull request description.
 

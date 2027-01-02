@@ -1,6 +1,6 @@
 # Seven days of C++ problem solving
 
-[Fork the repo](https://github.com/harshalDharpure/Cpp/fork) to keep your own notes or use the [practice log](TRACKER.md) locally. Budget 30–45 minutes per day. Beginners can spend two sessions on each day.
+[Fork the repo](https://github.com/harshalDharpure/competitive-programming-cpp/fork) to keep your own notes or use the [practice log](TRACKER.md) locally. Budget 30–45 minutes per day. Beginners can spend two sessions on each day.
 
 Before opening a solution, work through a tiny input on paper. State what your variables mean, write a first version and try to break it. If you need help, open the reasoning and leave the code folded.
 

@@ -47,8 +47,8 @@ Each page gives the input, output and an example. Reveal the reasoning first and
 Copy any C++ block into `main.cpp` and compile with modern GNU g++ supporting C++17 and `bits/stdc++.h`. You can also use the included Python 3.9+ helper. It requires no extra Python packages.
 
 ```sh
-git clone https://github.com/harshalDharpure/Cpp.git
-cd Cpp
+git clone https://github.com/harshalDharpure/competitive-programming-cpp.git
+cd competitive-programming-cpp
 python practice.py 212
 python practice.py 212 --save main.cpp
 g++ -std=gnu++17 -O2 main.cpp -o main
@@ -58,7 +58,7 @@ The first Python command compiles and checks the example. The second writes a ne
 
 ## Practice together
 
-[Fork the repository](https://github.com/harshalDharpure/Cpp/fork) for your solutions and [practice notes](TRACKER.md). Star the repo to find it again. [Follow Harshal](https://github.com/harshalDharpure) for more projects. A counterexample is a useful contribution. [See how to report one](CONTRIBUTING.md).
+[Fork the repository](https://github.com/harshalDharpure/competitive-programming-cpp/fork) for your solutions and [practice notes](TRACKER.md). Star the repo to find it again. [Follow Harshal](https://github.com/harshalDharpure) for more projects. A counterexample is a useful contribution. [See how to report one](CONTRIBUTING.md).
 
 ### Scope and testing
 
